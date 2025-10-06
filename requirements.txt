@@ -1,0 +1,6 @@
+numpy
+matplotlib
+joblib
+tqdm
+matplot2tikz
+scipy
