@@ -8,9 +8,9 @@ python3 -m pip install -r requirements.txt
 ```
 
 ## Overview
-- [simulate.ipynb](simulations/simulate.py) contains simulations of regime 1 (Proposition 1) and regime 2 (Proposition 2)
-- Change `RUN_SIMULATION_1` and `RUN_SIMULATION_2` to `False` in [simulate.ipynb](simulations/simulate.py) to plot without rerunning
-- Change `GENERATE_TEX` to `False` in [simulate.ipynb](simulations/simulate.py) to avoid generating .tex output
+- [simulate.ipynb](simulations/simulate.ipynb) contains simulations of regime 1 (Proposition 1) and regime 2 (Proposition 2)
+- Change `RUN_SIMULATION_1` and `RUN_SIMULATION_2` to `False` in [simulate.ipynb](simulations/simulate.ipynb) to plot without rerunning
+- Change `GENERATE_TEX` to `False` in [simulate.ipynb](simulations/simulate.ipynb) to avoid generating .tex output
 
 ## Default Parameters
 - Data in [data](simulations/data) corresponds to running regimes 1 and 2 with the following parameters
