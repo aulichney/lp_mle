@@ -1,5 +1,15 @@
 # Suboptimality of the MLE Simulations
 
+## Citation 
+```
+@article{aolaritei2025revisiting,
+  title={Revisiting mean estimation over $$\backslash$ell\_p $ balls: Is the MLE optimal?},
+  author={Aolaritei, Liviu and Jordan, Michael I and Pathak, Reese and Ulichney, Annie},
+  journal={arXiv preprint arXiv:2506.10354},
+  year={2025}
+}
+```
+
 ## Setup
 ```
 python3 -m venv venv
